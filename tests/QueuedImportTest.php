@@ -62,7 +62,7 @@ class QueuedImportTest extends TestCase
 
     public function test_can_batch_an_import()
     {
-        if (!class_exists(\Illuminate\Bus\Batchable::class)) {
+        if (!trait_exists(\Illuminate\Bus\Batchable::class)) {
             $this->markTestSkipped('Batch jobs are not supported in this version of Laravel.');
         }
 
